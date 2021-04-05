@@ -35,3 +35,11 @@ You will need at least 500 MB RAM.
 | SK6812      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :x:                | Not tested, but should work.                       |
 | WS2801      | :x: Raspberry Pi <br/> :x: ESP | :x: | Not tested yet. The libraries do not provide a clock signal.                      |
 
+# Microphones / Sound Cards
+Every microphone or sound card, which is compatible with Linux should work.
+| Model Name                   | Compatible          | Compatibility confirmed  | Comment                                                              | 
+|------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
+| Sabrent AU-MMSA              | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
+| CSL A20613x4                 | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
+| TONOR G11             | :heavy_check_mark:  | :heavy_check_mark:  | My current microphone. Works very good.  |
+
