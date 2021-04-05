@@ -373,8 +373,8 @@ Type=simple
 User=root
 WorkingDirectory=/share/music_led_strip_control/server
 ExecStart=python3 main.py
-Restart=always
-RestartSec=5
+Restart=on-abnormal
+RestartSec=10
 KillMode=control-group
 
 [Install]
