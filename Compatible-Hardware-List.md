@@ -2,8 +2,8 @@ These tables contain all compatible and incompatible hardware we have tested.
 If you have a device, that is not listed, please send us your experience.
 
 # Raspberry Pi
-
-| Model Name                   | Compatible          | Statement verified  | Comment                                                                   | 
+You will need at least 500 MB RAM.
+| Model Name                   | Compatible          | Compatibility confirmed  | Comment                                                              | 
 |------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
 | Raspberry Pi Compute Module  | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
 | Raspberry Pi Model B+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
@@ -14,7 +14,7 @@ If you have a device, that is not listed, please send us your experience.
 | Raspberry Pi Zero            | :x:                 | :heavy_check_mark:  | The program is running, but only with 24 fps. Not recommended.            |
 
 # ESP
-| Model Name                   | Compatible          | Statement verified  | Comment                                                                   | 
+| Model Name                   | Compatible          | Compatibility confirmed  | Comment                                                              | 
 |------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
 | ESP8266                      | :heavy_check_mark:  | :heavy_check_mark:  | Tested with a Node MCU. Please check your form factor. You will need the RX Pin.   |
 | ESP32                        | :question:          | :x:                 | Not tested, but could work. The libraries have to be compatible.          |
@@ -25,5 +25,13 @@ If you have a device, that is not listed, please send us your experience.
 | Arduino Uno                  | :x:                 | :heavy_check_mark:  | The Arduino Uno has no included wifi module.                              |
 | Arduino Mega                 | :x:                 | :heavy_check_mark:  | The Arduino Mega has no included wifi module.                             |
 
-
+# LED Strips
+| Model Name  | Compatible                                                   | Compatibility confirmed | Comment                                       | 
+|-------------|--------------------------------------------------------------|--------------------|----------------------------------------------------|
+| WS2812B     | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :heavy_check_mark: | Works properly.                                    |
+| WS2815      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :heavy_check_mark: | Works properly.                                    |
+| WS2811      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :heavy_check_mark: | Verified by an User.                               |
+| WS2813      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :x:                | Not tested, but should work.                       |
+| SK6812      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :x:                | Not tested, but should work.                       |
+| WS2801      | :x: Raspberry Pi <br/> :x: ESP | :x: | Not tested yet. The libraries do not provide a clock signal.                      |
 
