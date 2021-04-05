@@ -3,7 +3,7 @@ If you have a device, that is not listed, please send us your experience.
 
 # Raspberry Pi
 
-| Model Name                   | Compatible          | Verified            | Comment                                                                   | 
+| Model Name                   | Compatible          | Statement verified  | Comment                                                                   | 
 |------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
 | Raspberry Pi Compute Module  | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
 | Raspberry Pi Model B+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
@@ -14,12 +14,12 @@ If you have a device, that is not listed, please send us your experience.
 | Raspberry Pi Zero            | :x:                 | :heavy_check_mark:  | The program is running, but only with 24 fps. Not recommended.            |
 
 # ESP
-| Model Name                   | Compatible          | Verified            | Comment                                                                   | 
+| Model Name                   | Compatible          | Statement verified  | Comment                                                                   | 
 |------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
 | ESP8266                      | :heavy_check_mark:  | :heavy_check_mark:  | Tested with a Node MCU. Please check your form factor. You will need the RX Pin.   |
-| ESP32                        | :question:          | :question:          | Not tested, but could work. The libraries have to be compatible.          |
-| ARDUINO NANO 33 IOT          | :question:          | :question:          | Could work, but not tested.                                               |
-| ARDUINO UNO WIFI REV2        | :question:          | :question:          | Could work, but not tested.                                               |
+| ESP32                        | :question:          | :x:                 | Not tested, but could work. The libraries have to be compatible.          |
+| ARDUINO NANO 33 IOT          | :question:          | :x:                 | Could work, but not tested.                                               |
+| ARDUINO UNO WIFI REV2        | :question:          | :x:                 | Could work, but not tested.                                               |
 | Arduino Nano                 | :x:                 | :heavy_check_mark:  | The Arduino Nano has no included wifi module.                             |
 | Arduino Micro                | :x:                 | :heavy_check_mark:  | The Arduino Micro has no included wifi module.                            |
 | Arduino Uno                  | :x:                 | :heavy_check_mark:  | The Arduino Uno has no included wifi module.                              |
