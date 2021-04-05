@@ -5,13 +5,18 @@ If you have a device, that is not listed, please send us your experience.
 You will need at least 500 MB RAM.
 | Model Name                   | Compatible          | Compatibility confirmed  | Comment                                                              | 
 |------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
-| Raspberry Pi Compute Module  | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
-| Raspberry Pi Model B+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
-| Raspberry Pi 2 Model B       | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
-| Raspberry Pi 3 Model B       | :heavy_check_mark:  | :x:                 | Not tested, but it could have enough performance.                         |
-| Raspberry Pi 3 Model B+      | :heavy_check_mark:  | :heavy_check_mark:  | Working just fine. Tested with 5+ devices and 500+ LEDs                   |
 | Raspberry Pi 4 Model B       | :heavy_check_mark:  | :heavy_check_mark:  | Working just fine. Tested with 11+ devices and 1200+ LEDs                 |
+| Raspberry Pi 3 Model B+      | :heavy_check_mark:  | :heavy_check_mark:  | Working just fine. Tested with 5+ devices and 500+ LEDs                   |
+| Raspberry Pi 3 Model B       | :heavy_check_mark:  | :x:                 | Not tested, but it could have enough performance.                         |
+| Raspberry Pi 3 Model A       | :heavy_check_mark:  | :x:                 | Not tested, but it could have enough performance.                         |
+| Raspberry Pi 2 Model B       | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+| Raspberry Pi Model B+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+| Raspberry Pi Model A+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
 | Raspberry Pi Zero            | :x:                 | :heavy_check_mark:  | The program is running, but only with 24 fps. Not recommended.            |
+| Raspberry Pi Zero W          | :x:                 | :heavy_check_mark:  | The program is running, but only with 24 fps. Not recommended.            |
+| Raspberry Pi Pico            | :x:                 | :heavy_check_mark:  | The pico is a microcontroller. The program will need a Linux system.      |
+| Raspberry Pi Compute Module  | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+
 
 # ESP
 | Model Name                   | Compatible          | Compatibility confirmed  | Comment                                                              | 
@@ -37,9 +42,10 @@ You will need at least 500 MB RAM.
 
 # Microphones / Sound Cards
 Every microphone or sound card, which is compatible with Linux should work.
-| Model Name                   | Compatible          | Compatibility confirmed  | Comment                                                              | 
-|------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
-| Sabrent AU-MMSA              | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
-| CSL A20613x4                 | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
-| TONOR G11             | :heavy_check_mark:  | :heavy_check_mark:  | My current microphone. Works very good.  |
+| Model Name          | Compatible          | Compatibility confirmed  | Comment                                                              | 
+|---------------------|---------------------|---------------------|---------------------------------------------------------------------------|
+| Sabrent AU-MMSA     | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
+| CSL A20613x4        | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
+| TONOR G11           | :heavy_check_mark:  | :heavy_check_mark:  | My current microphone. Works very good.  |
+| Hiro Ichos          | :heavy_check_mark:  | :heavy_check_mark:  | Works fine.  |
 
