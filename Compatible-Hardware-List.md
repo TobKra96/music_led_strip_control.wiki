@@ -1,0 +1,20 @@
+These tables contain all compatible and incompatible hardware we have tested.
+If you have a device, that is not listed, please send us your experience.
+
+# Raspberry Pi
+
+| Model Name                   | Compatible          | Verified            | Comment                                                                   | 
+|------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
+| Raspberry Pi Compute Module  | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+| Raspberry Pi Model B+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+| Raspberry Pi 2 Model B       | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+| Raspberry Pi 3 Model B       | :heavy_check_mark:  | :x:                 | Not tested, but it could have enough performance.                         |
+| Raspberry Pi 3 Model B+      | :heavy_check_mark:  | :heavy_check_mark:  | Working just fine. Tested with 5+ devices and 500+ LEDs                   |
+| Raspberry Pi 4 Model B       | :heavy_check_mark:  | :heavy_check_mark:  | Working just fine. Tested with 11+ devices and 1200+ LEDs                 |
+| Raspberry Pi Zero            | :x:                 | :heavy_check_mark:  | The program is running, but only with 24 fps. Not recommended.            |
+
+# ESP
+| Model Name                   | Compatible          | Verified            | Comment                                                                   | 
+|------------------------------|---------------------|---------------------|---------------------------------------------------------------------------|
+| Raspberry Pi Compute Module  | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+
