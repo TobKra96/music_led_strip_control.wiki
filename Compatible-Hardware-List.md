@@ -1,6 +1,11 @@
 These tables contain all compatible and incompatible hardware we have tested.
 If you have a device, that is not listed, please send us your experience.
 
+The column "Compatible" represents if the hardware is compatible :heavy_check_mark:, unknown :question: or not compatible :x:.  
+The column "Compatibility confirmed" represents, if we have actually confirmed the compatibility :heavy_check_mark:, or if we have not checked it yet :x:.  
+
+All data are without warranty.
+
 # Raspberry Pi
 You will need at least 500 MB RAM.
 | Model Name                   | Compatible          | Compatibility confirmed  | Comment                                                              | 
