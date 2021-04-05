@@ -1,4 +1,7 @@
 # Overview
+
+[Compatible Hardware List](https://github.com/TobKra96/music_led_strip_control/wiki/Compatible-Hardware-List)
+
 ## Installing and Updating
 
  [Installation Guide](https://github.com/TobKra96/music_led_strip_control/wiki/Installation-Guide)
