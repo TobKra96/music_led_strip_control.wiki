@@ -4,6 +4,7 @@ If you have a device, that is not listed, please send us your experience.
 The column "Compatible" represents if the hardware is compatible :heavy_check_mark:, unknown :question: or not compatible :x:.  
 The column "Compatibility confirmed" represents, if we have actually confirmed the compatibility :heavy_check_mark:, or if we have not checked it yet :x:.  
 
+These lists are not complete.
 All data are without warranty.
 
 # Raspberry Pi
