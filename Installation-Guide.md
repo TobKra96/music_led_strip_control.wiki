@@ -835,6 +835,20 @@ Download the 3D Printer Files here:
 
 [Thingiverse Download](https://www.thingiverse.com/thing:4746518)
 
+Partlist:
+* 1x ESP8266 Node MCU from Amica
+* 1x 1k Potentiometer
+* 1x Aluminium Profile 1m (Chesbung LED Aluminium Profile 1m) [Amazon Link](https://www.amazon.de/gp/product/B07PSNJMPN)
+* 1x 1m WS2812B 60 LEDs/m
+* 1x 1x Prototyping Board 5cm * 7cm (real ~5,125cm * 7,02cm * 1,23mm)
+* 1x 5V 5A Power supply BTF-25-5 (77,55cm * 110mm * 36,28mm)
+* 1x AGC fuse holder [Amazon Link](https://www.amazon.de/gp/product/B07H95D6YG)
+* 1x PCB Mount Screw RUNCCI-YUN [Amazon Link](https://www.amazon.de/gp/product/B07P952VLN)
+
+
+Aluminium Profile:  
+![alu_profile](https://user-images.githubusercontent.com/7833146/114300089-d8669f80-9abe-11eb-8044-4a8dcf9969c0.jpg)
+
 ![Bild1](https://user-images.githubusercontent.com/7833146/105577428-e8050080-5d79-11eb-8c7f-5b96c8af3938.jpg)
 ![Bild2](https://user-images.githubusercontent.com/7833146/105577429-e9cec400-5d79-11eb-9a12-dcee1c5d842b.jpg)
 ![Bild3](https://user-images.githubusercontent.com/7833146/105577430-eb988780-5d79-11eb-8237-79fe2a5e1e2c.jpg)
