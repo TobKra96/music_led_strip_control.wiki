@@ -841,7 +841,7 @@ Partlist:
 * 1x Aluminium Profile 1m (Chesbung LED Aluminium Profile 1m) [Amazon Link](https://www.amazon.de/gp/product/B07PSNJMPN)
 * 1x 1m WS2812B 60 LEDs/m
 * 1x 1x Prototyping Board 5cm * 7cm (real ~5,125cm * 7,02cm * 1,23mm)
-* 1x 5V 5A Power supply BTF-25-5 (77,55cm * 110mm * 36,28mm)
+* 1x 5V 5A Power supply BTF-25-5 (77,55mm * 110mm * 36,28mm)
 * 1x AGC fuse holder [Amazon Link](https://www.amazon.de/gp/product/B07H95D6YG)
 * 1x PCB Mount Screw RUNCCI-YUN [Amazon Link](https://www.amazon.de/gp/product/B07P952VLN)
 
