@@ -53,5 +53,6 @@ Every microphone or sound card, which is compatible with Linux should work.
 | Sabrent AU-MMSA     | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
 | CSL A20613x4        | :heavy_check_mark:  | :heavy_check_mark:  | Works. A little bit noisy and quiet. Tested with Speedlink SPES Clip-On Microphone  |
 | TONOR G11           | :heavy_check_mark:  | :heavy_check_mark:  | My current microphone. Works very good.  |
+| TONOR T30           | :heavy_check_mark:  | :heavy_check_mark:  | Used by flusier |
 | Hiro Ichos          | :heavy_check_mark:  | :heavy_check_mark:  | Works fine.  |
 
