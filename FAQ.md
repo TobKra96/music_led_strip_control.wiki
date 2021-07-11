@@ -13,5 +13,9 @@ Why do not the music effects work?
 * Issues with the LED Strip 
 * Issues with the LED Strip driven by the Raspberry Pi  
 * Issues with the LED Strip driven by the ESP  
+* General
+Can I change effects externally without the web interface?
+How can I create my own effect?
+Can I use any Linux distro as MLSC server?
 
 Known limitations
