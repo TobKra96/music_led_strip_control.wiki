@@ -42,7 +42,7 @@ You will need at least 500 MB RAM.
 | WS2812B     | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :heavy_check_mark: | Works properly.                                    |
 | WS2815      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :heavy_check_mark: | Works properly.                                    |
 | WS2811      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :heavy_check_mark: | Verified by an User.                               |
-| WS2813      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :x:                | Not tested, but should work.                       |
+| WS2813      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :heavy_check_mark: | Confirmed by carlyd95 with rpi 4 + esp 8266                       |
 | SK6812      | :heavy_check_mark: Raspberry Pi <br/> :heavy_check_mark: ESP | :x:                | Not tested, but should work.                       |
 | WS2801      | :x: Raspberry Pi <br/> :x: ESP | :x: | Not tested yet. The libraries do not provide a clock signal.                      |
 
