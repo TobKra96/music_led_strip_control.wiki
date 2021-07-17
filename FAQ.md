@@ -119,5 +119,10 @@ Please check your config first.
 
 ## General
 ### Can I change effects externally without the web interface?
+Yes, you can do it via the REST API. Please see the API documentation inside your Webinterface.
+
 ### How can I create my own effect?
+Please see the small tutorial: [Create a custom effect](https://github.com/TobKra96/music_led_strip_control/wiki/Create-a-custom-effect)
+
 ### Can I use any Linux distro as MLSC server?  
+Yes
