@@ -3,25 +3,25 @@ This wiki page contains the most frequently asked questions.
 Please take a look, maybe you will find your answers.
 
 ### Overview
-* **[Issues with dimensioning the setup.](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/_edit#issues-with-dimensioning-the-setup)**  
-[How many frames per second will the setup have?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/_edit#how-many-frames-per-second-will-the-setup-have)  
-[How many Ampere does the power supply needs?](s)
-* **[Issues with installing MLSC](s)**  
-* **[Issues with starting MLSC](s)**  
-* **[Issues with the microphone](s)**  
-[Which microphone should I use for my setup?](s)
-[Why do not the music effects work?](s)
-* **[Issues with the LED Strip](s)**  
-[Why do not the LEDs light up?](s)
-[Why do my LEDs flicker?](s)  
-* **[Issues with the LED Strip driven by the Raspberry Pi](s)**  
-* **[Issues with the LED Strip driven by the ESP](s)**  
-[Why doesn't my ESP connect to the wifi?](s)
-* **[General](s)**  
-[Can I change effects externally without the web interface?](s)  
-[How can I create my own effect?](s)  
+* **[Issues with dimensioning the setup.](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-dimensioning-the-setup)**  
+[How many frames per second will the setup have?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#how-many-frames-per-second-will-the-setup-have)  
+[How many Ampere does the power supply needs?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#how-many-ampere-does-the-power-supply-needs)
+* **[Issues with installing MLSC](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-installing-mlsc)**  
+* **[Issues with starting MLSC](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-starting-mlsc)**  
+* **[Issues with the microphone](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-microphone)**  
+[Which microphone should I use for my setup?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#which-microphone-should-i-use-for-my-setup)   
+[Why do not the music effects work?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-do-not-the-music-effects-work)
+* **[Issues with the LED Strip](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-led-strip)**  
+[Why do not the LEDs light up?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-do-not-the-leds-light-up)  
+[Why do my LEDs flicker?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-do-my-leds-flicker)  
+* **[Issues with the LED Strip driven by the Raspberry Pi](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-led-strip-driven-by-the-raspberry-pi)**  
+* **[Issues with the LED Strip driven by the ESP](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-led-strip-driven-by-the-esp)**  
+[Why doesn't my ESP connect to the wifi?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-doesnt-my-esp-connect-to-the-wifi)
+* **[General](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#general)**  
+[Can I change effects externally without the web interface?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#can-i-change-effects-externally-without-the-web-interface)  
+[How can I create my own effect?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#how-can-i-create-my-own-effect)  
 [Can I use any Linux distro as MLSC server?](s)  
-[Known limitations](s)
+[Known limitations](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#can-i-use-any-linux-distro-as-mlsc-server)
 
 ## Issues with dimensioning the setup.
 ### How many frames per second will the setup have? 
