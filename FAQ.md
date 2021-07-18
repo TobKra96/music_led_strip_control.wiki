@@ -1,128 +1,145 @@
 This wiki page contains the most frequently asked questions.
 
-Please take a look, maybe you will find your answers.
+Please check if your question is already answered here.
+If your question is not covered in the FAQ, check the existing GitHub issues or create a new one. You can also ask a question in our Discord channel.
 
 ### Overview
-* **[Issues with dimensioning the setup.](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-dimensioning-the-setup)**  
-[How many frames per second will the setup have?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#how-many-frames-per-second-will-the-setup-have)  
-[How many Ampere does the power supply needs?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#how-many-ampere-does-the-power-supply-needs)
-* **[Issues with installing MLSC](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-installing-mlsc)**  
-* **[Issues with starting MLSC](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-starting-mlsc)**  
-* **[Issues with the microphone](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-microphone)**  
-[Which microphone should I use for my setup?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#which-microphone-should-i-use-for-my-setup)   
-[Why do not the music effects work?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-do-not-the-music-effects-work)
-* **[Issues with the LED Strip](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-led-strip)**  
-[Why do not the LEDs light up?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-do-not-the-leds-light-up)  
-[Why do my LEDs flicker?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-do-my-leds-flicker)  
-* **[Issues with the LED Strip driven by the Raspberry Pi](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-led-strip-driven-by-the-raspberry-pi)**  
-* **[Issues with the LED Strip driven by the ESP](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#issues-with-the-led-strip-driven-by-the-esp)**  
-[Why doesn't my ESP connect to the wifi?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#why-doesnt-my-esp-connect-to-the-wifi)
-* **[General](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#general)**  
-[Can I change effects externally without the web interface?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#can-i-change-effects-externally-without-the-web-interface)  
-[How can I create my own effect?](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#how-can-i-create-my-own-effect)  
-[Can I use any Linux distro as MLSC server?](s)  
-[Known limitations](https://github.com/TobKra96/music_led_strip_control/wiki/FAQ/#can-i-use-any-linux-distro-as-mlsc-server)
+* **[Issues with dimensioning the setup](#issues-with-dimensioning-the-setup)**  
+[How many frames per second will the setup have?](#how-many-frames-per-second-will-the-setup-have)   
+[How much amperage does the power supply require?](#how-much-amperage-does-the-power-supply-require)  
+* **[Issues with installing MLSC](#issues-with-installing-mlsc)**  
+* **[Issues with starting MLSC](#issues-with-starting-mlsc)**  
+* **[Issues with the microphone](#issues-with-the-microphone)**  
+[Which microphone should I use for my setup?](#which-microphone-should-i-use-for-my-setup)  
+[Why do the music effects not work?](#why-do-the-music-effects-not-work)  
+* **[Issues with the LED Strip](#issues-with-the-led-strip)**  
+[Why do the LEDs not light up?](#why-do-the-leds-not-light-up)  
+[Why do my LEDs flicker?](#why-do-my-leds-flicker)  
+* **[Issues with the LED Strip driven by the Raspberry Pi](#issues-with-the-led-strip-driven-by-the-raspberry-pi)**  
+* **[Issues with the LED Strip driven by the ESP](#issues-with-the-led-strip-driven-by-the-esp)**  
+[Why doesn't my ESP connect to the wifi?](#why-doesnt-my-esp-connect-to-the-wifi)  
+* **[General](#general)**  
+[Can I change effects externally without the web interface?](#can-i-change-effects-externally-without-the-web-interface)  
+[How can I create my own effect?](#how-can-i-create-my-own-effect)  
+[Can I use any Linux distro as an MLSC server?](#can-i-use-any-linux-distro-as-an-mlsc-server)  
+[Known limitations](#known-limitations)  
 
 ## Issues with dimensioning the setup.
-### How many frames per second will the setup have? 
+### How many frames per second will the setup have?
 The limit of the FPS is caused by the data transmission speed of the LED strip on big setups with 1000+ LEDs and the technical limitation to generate a new frame fast enough by the Raspberry Pi.
-  
-Formula:  
-**Transmission Speed / (Package Size * LED count) = FPS**  
-  
-Example:  
-Package Size: 24 Bit  
-Transmission Speed: 800 kBit/s  
-LED count: 900  
-  
-800.000 Bit/s / (24 Bit * 900 LEDs) = 37 FPS  
 
-### How many Ampere does the power supply needs?  
-The Ampere of your power supply depends on:  
+Formula:
+```mathematica
+Transmission Speed / (Package Size * LED count) = FPS
+```
+
+Example:
+```mathematica
+Package Size: 24 Bit
+Transmission Speed: 800 kBit/s
+LED count: 900
+```
+```mathematica
+800.000 Bit/s / (24 Bit * 900 LEDs) = 37 FPS
+```
+
+### How much amperage does the power supply require?
+The amperage of your power supply depends on:
 * LED count
-* Max Ampere per LED
+* Max amperage per LED
 
-Example WS2812B:  
-LED count: 900  
-Ampere per LED: 60mA (WS2812B)   
-Voltage of the LED: 5V  
-
+Example for `WS2812B`:
+```mathematica
+LED count: 900
+Ampere per LED: 60mA (WS2812B)
+Voltage of the LED: 5V
+```
+```mathematica
 900 LEDs * 0,06A = 54A
+```
 
-Example WS2815:  
-LED count: 900  
-Ampere per LED: 15mA (WS2815)   
-Voltage of the LED: 12V  
-
+Example for `WS2815`:
+```mathematica
+LED count: 900
+Ampere per LED: 15mA (WS2815)
+Voltage of the LED: 12V
+```
+```mathematica
 900 LEDs * 0,015A = 13.5A
+```
 
 ## Issues with installing MLSC
-Please check:
-* You are connected with the internet
-* There is no misspelling in the URL
-* You are running the command on a Raspberry Pi
+Please check that:
+* You are connected to the internet
+* The URL is not misspelled
+* You are running the installation command on a Raspberry Pi or another [compatible linux distro](#can-i-use-any-linux-distro-as-an-mlsc-server)
 
 ## Issues with starting MLSC
+Make sure you are running MLSC with `sudo`.
+
 Please check if there is a newer version already online, that may fix your issue.
 
-To find the source of the issue, you can start to isolate it. E.g. Plug in a Mic / Plug out a Mic.
+To find the source of the issue, try isolating different components. For example, plug/unplug the microphone.
 
-If you do not find a solution, you can write a ticket on GitHub. Please provide us the console output, the config, and a detailed issue description.
+If you cannot find a solution, create an issue on GitHub. Please provide us the console output, the config, and a detailed issue description for us to be able to reproduce it.
 
 ## Issues with the microphone
 
 ### Which microphone should I use for my setup?
-You can use every microphone, which supports Linux.
-There is a list with tested microphones here: [Compatible Hardware List](https://github.com/TobKra96/music_led_strip_control/wiki/Compatible-Hardware-List)
+You can use any microphone that is compatible with Linux.
+There is a list with tested microphones here: [Compatible Hardware List](Compatible-Hardware-List.md)
 
-### Why do not the music effects work?
+### Why do the music effects not work?
 There are several causes for such an issue:
-* The microphone is not plugged in.
-* Wrong configuration. The microphone sample rate is wrong, or the wrong audio device was selected.
+* The microphone is not plugged in or the connection is faulty.
+* Incorrect configuration. The microphone sample rate is wrong, or the wrong audio device was selected.
 * The microphone level is too low.
 
 ## Issues with the LED Strip
-### Why do not the LEDs light up?
-* Check your wiring. 
-    * Does the LED share ground with the Raspberry Pi/ESP and the Power Supply? 
-    * Do you use the right Pin for the Data? 
-    * Do you use the Di (Data in) pin of the LED strip?
-    * If you are using a potentiometer, can you adjust it?
+### Why do the LEDs not light up?
+* Check your wiring:
+    * Does the LED share common ground with the Raspberry Pi/ESP and the Power Supply?
+    * Is the right Pin for the Data used?
+    * Is the Di (Data in) pin of the LED strip used?
+    * If you are using a potentiometer, try adjusting it.
 * Is MLSC running?
-* Have you plugged in your power supply?
+* Is your power supply plugged in and working properly?
 
 ### Why do my LEDs flicker?
-The flickering will be caused by a bad data signal. You can increase the signal quality by:
-* Add a potentiometer to the data wire.
-* Add a logic level converter, which is specified for high data rates like 800kBit/s. Additionally, it should shift 3,3V to 5V.
+The flickering could be caused by a bad data signal. You can increase the signal quality by:
+* Adding a potentiometer to the data wire.
+* Adding a logic level converter, which is specified for high data rates like 800kBit/s. Additionally, it should shift the voltage from 3.3V to 5V.
 
 ## Issues with the LED Strip driven by the Raspberry Pi
-You can test the Output by using an example script. Please ensure you stopped MLSC before.
-The script is located on: `/share/music_led_strip_control/test/raspi_led_test.py`. Please adjust all important variables before executing the script.
+You can test the Output by using the example script. Please ensure you stopped MLSC before.
+The script is located at: `/share/music_led_strip_control/test/raspi_led_test.py`. Adjust all important variables to match your setup before executing the script.
 
-If you want to run 2 LED strips on one Raspberry Pi, you have to follow these instructions: [rpi_ws281x instructions](https://github.com/jgarff/rpi_ws281x#pwm)
+If you want to run 2 LED strips with one Raspberry Pi, you have to follow these instructions: [rpi_ws281x instructions](https://github.com/jgarff/rpi_ws281x#pwm)
 
 
 ## Issues with the LED Strip driven by the ESP
-### Why doesn't my ESP connect to the wifi?
-Please check your config first.
+### Why doesn't my ESP connect to the WiFi?
+Check your config first:
 * Does the IP match?
-* Do you set a subnet mask, which is valid?
-* Have you configured the SID?
+* Did you set up a valid subnet mask?
+* Have you configured the SSID?
 * Are the following programs configured and running:
     * dhcpcd
     * dnsmasq
     * hostapd
-* Can you see the Wifi network in with another device.
-* What does the log of hostapd say?
-* You can try to change the wifi channel inside `/etc/hostapd/hostapd.conf`
+* Is the WiFi network visible from another device?
+* What does the `hostapd` log say?
+* You can try changing the wifi channel inside `/etc/hostapd/hostapd.conf`
 
 ## General
 ### Can I change effects externally without the web interface?
-Yes, you can do it via the REST API. Please see the API documentation inside your Webinterface.
+Yes, you can do it via the REST API. Please check the API documentation inside your web interface.
 
 ### How can I create my own effect?
-Please see the small tutorial: [Create a custom effect](https://github.com/TobKra96/music_led_strip_control/wiki/Create-a-custom-effect)
+Please see the small tutorial: [Create a custom effect](Create-a-custom-effect.md)
 
-### Can I use any Linux distro as MLSC server?  
-Yes
+### Can I use any Linux distro as an MLSC server?
+Any Linux distro that uses the [APT package manager](https://wiki.debian.org/Apt) should work. Examples are Debian, and its derivatives, like Ubuntu, Elementary OS, Linux Mint.
+
+## Known limitations
+This section will be added soon.
