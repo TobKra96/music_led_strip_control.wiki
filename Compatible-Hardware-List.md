@@ -22,6 +22,7 @@ You will need at least 500 MB RAM.
 | Raspberry Pi Zero W          | :x:                 | :heavy_check_mark:  | The program is running, but only with 24 fps. Not recommended.            |
 | Raspberry Pi Pico            | :x:                 | :heavy_check_mark:  | The pico is a microcontroller. The program will need a Linux system.      |
 | Raspberry Pi Compute Module  | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
+| Raspberry Pi zero 2 W        | :question:          | :x:                 | Not tested.                    |
 
 
 # ESP
