@@ -4,13 +4,15 @@
 
 This installation guide will help you install your own MLSC on your Raspberry Pi.
 
-Check out the tutorial video I created for the manual installation:
+Advanced users can check out the tutorial video I created for the manual installation:
 
 <p align="center">
   <a style="text-decoration:none" href="https://youtu.be/ShpOVoOpqrQ">
     <img src="https://user-images.githubusercontent.com/24798198/108500735-87051580-72b0-11eb-8841-65f79421277a.png" alt="Tutorial_Github" />
   </a>
 </p>
+
+The installation script `setup.sh` simplifies the process shown in the video.
 
 ## Overview
 
@@ -36,10 +38,10 @@ Installation was tested on a fresh image of "Raspberry Pi OS Lite" 2021 11th Jan
 
 Run the following command in your terminal:
 ```shell
-curl -sSL https://raw.githubusercontent.com/TobKra96/music_led_strip_control/master/setup.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/TobKra96/music_led_strip_control/master/setup.sh | sudo bash -s -- -b master
 ```
 
-After the installation was successful, continue with the following steps: [Configure Music LED Strip Control](https://github.com/TobKra96/music_led_strip_control/wiki/Installation-Guide/_edit#configure-music-led-strip-control)
+After the installation was successful, continue with the following steps: [Configure Music LED Strip Control](#configure-music-led-strip-control)
 
 
 ## Configure Music LED Strip Control
@@ -73,8 +75,7 @@ INFO     - libs.audio_process_service     - Using 1 - USB PnP Sound Device: Audi
 INFO     - libs.device                    - Starting device: Raspberry Pi
 ```
 
-The output means that MLSC found two audio inputs with the IDs 1 and 2. 1 is the USB Audio Device and 2 is the default audio device.
-We want to use "2 - default - 44100.0" as the input device.
+The output means that MLSC found two audio inputs with the IDs `1` and `2`. `1` is the USB Audio Device and `2` is the default audio device.
 
 Keep the program running and open a web browser on a device on the same local network.
 
@@ -84,22 +85,21 @@ http://<IP_OF_RASPBERRY_PI>:8080
 ```
 
 Replace `<IP_OF_RASPBERRY_PI>` with the IP or hostname of the Raspberry Pi.
+> Note: `raspberrypi.local:8080` should also work.
 
 Make sure the port is set to the default port: **8080**
 
 The Dashboard should appear. Select **General Settings** in the navigation sidebar:
 
-![image](https://user-images.githubusercontent.com/24798198/113498860-17ba4c80-9511-11eb-81f6-cda8e76230ed.png)
+![image](https://user-images.githubusercontent.com/24798198/143781844-4308d297-0517-4fab-8aad-4b92129c1b6a.png)
 
-Now you should see the General Settings with **Audio Source ID** and **Default Sample Rate**.
+Now you should see the General Settings with **Audio Device** and **Default Sample Rate**.
 
-![image](https://user-images.githubusercontent.com/24798198/113498891-4cc69f00-9511-11eb-821c-cb4387ce3d08.png)
+![image](https://user-images.githubusercontent.com/24798198/143782028-d9341afe-29ad-43ac-b4be-c8355975ea64.png)
 
-Change it to the matching entry that was in the console output, "2 - default - 44100.0":
-```
-Audio Source ID = 2
-Default Sample Rate = 44100
-```
+In the **Audio Device** dropdown select the applicable device option.
+
+In the **Default Sample Rate** write the matching entry that was in the console output: `44100`.
 
 Press the "Save" button on the bottom of the General Settings page. The changes should be applied.
 
@@ -107,11 +107,11 @@ Press the "Save" button on the bottom of the General Settings page. The changes 
 
 Restart MLSC:
 
-Press "CTRL+C" and restart `main.py`:
+Press <kbd>CTRL</kbd>+<kbd>C</kbd> and restart `main.py`:
 ```shell
 sudo python3 main.py
 ```
-The error should disappear and MLSC automatically will select the input device with the ID 2.
+The error should disappear and MLSC automatically will use the selected input device.
 
 
 ***
@@ -152,22 +152,22 @@ Make sure the port is set to the default port: **8080**
 
 Go to **Device Settings**:
 
-![image](https://user-images.githubusercontent.com/24798198/113498860-17ba4c80-9511-11eb-81f6-cda8e76230ed.png)
+![image](https://user-images.githubusercontent.com/24798198/143782310-2effdaf3-2927-48f3-b867-a2251398167a.png)
 
 Create a new device:
 
-![image](https://user-images.githubusercontent.com/24798198/113499089-7d0f3d00-9513-11eb-9a40-ca96bede7905.png)
+![image](https://user-images.githubusercontent.com/24798198/143782418-9076b767-bf7f-4cd2-b9e1-6a89d81103d1.png)
 
 Now change the following inputs according to your needs:
 
-![image](https://user-images.githubusercontent.com/24798198/113499103-b2b42600-9513-11eb-8434-535d36baf336.png)
+![image](https://user-images.githubusercontent.com/24798198/143782742-ea0dd184-834e-4ed8-85e7-8f8a4ba3dfab.png)
 
 1. Switch to the previously created device. It should appear as "Default Device".
 2. Enter a name for the device.
 3. Set the max FPS. Higher FPS causes higher CPU usage. Using 60 FPS is recommended.
 4. Enter the LED count.
 5. Define the middle of the LED Strip. If you use your LED strip around a corner, you can enter the number of LEDs before the corner.
-6. Select "Output Raspberry Pi" as "Used Output Type".
+6. Set "Output Raspberry Pi" as "Selected Output Type".
 7. Adjust the brightness of the LEDs.
 8. The GPIO Data Pin. Use GPIO 18.
 9. Save the changes.
@@ -269,7 +269,7 @@ It should look like this:
 
 In this file, we set the static IP address of the interface `wlan0`.
 
-In Nano, you can save changes by pressing "Ctrl+X", "Y" and "Enter".
+In Nano, you can save changes by pressing <kbd>Ctrl</kbd>+<kbd>X</kbd>, "Y" and "Enter".
 
 Restart the DHCP Client Service:
 ```shell
@@ -386,7 +386,7 @@ Check if the configuration worked:
 sudo hostapd -dd /etc/hostapd/hostapd.conf
 ```
 
-You can stop it with "Ctrl+C".
+You can stop it with <kbd>Ctrl</kbd>+<kbd>C</kbd>.
 
 If hostapd won't start, you can try to unblock the WiFi and start hostapd again:
 ```shell
@@ -495,18 +495,18 @@ Make sure the port is set to the default port: **8080**
 
 Go to the Device Settings:
 
-![image](https://user-images.githubusercontent.com/24798198/113498860-17ba4c80-9511-11eb-81f6-cda8e76230ed.png)
+![image](https://user-images.githubusercontent.com/24798198/143782310-2effdaf3-2927-48f3-b867-a2251398167a.png)
 
 Add a new device with the following settings:
 
-![image](https://user-images.githubusercontent.com/24798198/113499297-26a2fe00-9515-11eb-8e4d-fbb482a23fbc.png)
+![image](https://user-images.githubusercontent.com/24798198/143782727-40c4c989-f26e-4f45-9239-38026b1a6d4d.png)
 
 1. Switch to the newly created device. It should appear as "Default Device".
 2. Enter a name for the device.
 3. Set the max FPS. Higher FPS causes higher CPU usage. Using 60 FPS is recommended.
 4. Enter the LED count.
 5. Define the mid of the LED Strip. If you use your LED strip around a corner, you can enter the number of LEDs before the corner.
-6. Select "Output Network via UDP" as "Used Output Type".
+6. Set "Output Network via UDP" as "Selected Output Type".
 7. Set the IP Address of the ESP.
 8. The port of the UDP connection. 7777 is the default setting.
 9. Save the changes.
@@ -515,7 +515,7 @@ Now you can turn on the LED Strip and check if the Network Connection and the LE
 
 ### Error Handling
 There are multiple logging mechanisms implemented. The ESP Led Strip shows an LED Code during the connection phase.  
-`LED 1: Connecting` - The LED Stip tries to connect. The LED will blink.  
+`LED 1: Connecting` - The LED Strip tries to connect. The LED will blink.  
 `LED 2: Reconnected` - Indicates if the LED Strip reconnected to the local network.  
 `LED 3: WL_CONNECTED` - ESP connected to the WiFi Network.  
 `LED 4: WL_NO_SHIELD` - Could not find a WiFi shield.  
@@ -537,10 +537,10 @@ Download the 3D Printer Files here:
 
 [Thingiverse Download](https://www.thingiverse.com/thing:4746518)
 
-Partlist:
+Part list:
 * 1x ESP8266 Node MCU from Amica
 * 1x 1k Potentiometer
-* 1x Aluminium Profile 1m (Chesbung LED Aluminium Profile 1m) [Amazon Link](https://www.amazon.de/gp/product/B07PSNJMPN)
+* 1x Aluminum Profile 1m (Chesbung LED Aluminum Profile 1m) [Amazon Link](https://www.amazon.de/gp/product/B07PSNJMPN)
 * 1x 1m WS2812B 60 LEDs/m
 * 1x 1x Prototyping Board 5cm * 7cm (real ~5,125cm * 7,02cm * 1,23mm)
 * 1x 5V 5A Power supply BTF-25-5 (77,55mm * 110mm * 36,28mm)
@@ -548,7 +548,7 @@ Partlist:
 * 1x PCB Mount Screw RUNCCI-YUN [Amazon Link](https://www.amazon.de/gp/product/B07P952VLN)
 
 
-Aluminium Profile:  
+Aluminum Profile:  
 ![alu_profile](https://user-images.githubusercontent.com/7833146/114300089-d8669f80-9abe-11eb-8044-4a8dcf9969c0.jpg)
 
 ![Bild1](https://user-images.githubusercontent.com/7833146/105577428-e8050080-5d79-11eb-8c7f-5b96c8af3938.jpg)
@@ -558,4 +558,4 @@ Aluminium Profile:
 ![Bild9](https://user-images.githubusercontent.com/7833146/105577988-5c8d6e80-5d7d-11eb-89c1-358e1bf94436.jpg)
 ![Bild10](https://user-images.githubusercontent.com/7833146/105577989-5dbe9b80-5d7d-11eb-8f30-55d51903eb40.jpg)
 
-Revision 2.2
+Revision 2.3
