@@ -15,7 +15,7 @@ You will need at least 500 MB RAM.
 | Raspberry Pi 3 Model B+      | :heavy_check_mark:  | :heavy_check_mark:  | Working just fine. Tested with 5+ devices and 500+ LEDs                   |
 | Raspberry Pi 3 Model B       | :heavy_check_mark:  | :x:                 | Not tested, but it could have enough performance.                         |
 | Raspberry Pi 3 Model A       | :heavy_check_mark:  | :x:                 | Not tested, but it could have enough performance.                         |
-| Raspberry Pi 2 Model B       | :heavy_check_mark:  | :heavy_check_mark:  | Tested by Lemn8. Tested with 60 LEDs -> 60 FPS                            |
+| Raspberry Pi 2 Model B       | :heavy_check_mark:  | :heavy_check_mark:  | Tested by Lemn8. Tested with 300 LEDs -> 60 FPS                           |
 | Raspberry Pi Model B+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
 | Raspberry Pi Model A+        | :question:          | :x:                 | Not tested. We expect, it has not enough performance.                     |
 | Raspberry Pi Zero            | :x:                 | :heavy_check_mark:  | The program is running, but only with 24 fps. Not recommended.            |
