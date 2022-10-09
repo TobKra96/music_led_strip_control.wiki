@@ -114,7 +114,14 @@ The flickering could be caused by a bad data signal. You can increase the signal
 You can test the Output by using the example script. Please ensure you stopped MLSC before.
 The script is located at: `/share/music_led_strip_control/test/raspi_led_test.py`. Adjust all important variables to match your setup before executing the script.
 
-If you want to run 2 LED strips with one Raspberry Pi, you have to follow these instructions: [rpi_ws281x instructions](https://github.com/jgarff/rpi_ws281x#pwm)
+If you want to drive **2 different stripes** on the Rapberry Pi, you have to use:
+- Different direct memory access channel (DMA)
+- Select the PWM channel (0 or 1). 
+- Dependent on the channel, you have to select the GPIO pin (Channel 0 - 12, 18 and Channel 1 - 13, 19 (only available on B+ and later))
+
+You can configure them inside MLSC Webinterface on the device settings. 
+
+Additionally, you have to disable the system audio, which uses one of the PWM modules that you need. See [rpi_ws281x instructions](https://github.com/jgarff/rpi_ws281x#pwm)
 
 
 ## Issues with the LED Strip driven by the ESP
